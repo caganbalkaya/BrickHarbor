@@ -1,12 +1,14 @@
 # Brick Harbor
 
-**A little arcade escape.**
+**A pixel arcade brick-breaker.**
 
-A classic brick-breaker with an original harbor-inspired palette, three handcrafted shores, responsive Canvas rendering and optional synthesized sound. Built with **TypeScript and browser APIs**, with no runtime framework or game engine.
+A classic brick-breaker with an low-resolution pixel graphics, three handcrafted stages, responsive Canvas rendering and optional synthesized sound. Built with **TypeScript and browser APIs**, with no runtime framework or game engine.
 
-**[Play in your browser](https://caganbalkaya.github.io/BrickHarbor/)** · [Download v1.0.0](https://github.com/caganbalkaya/BrickHarbor/releases/tag/v1.0.0)
+**[Play in your browser](https://caganbalkaya.github.io/BrickHarbor/)** · [Download v1.1.0](https://github.com/caganbalkaya/BrickHarbor/releases/tag/v1.1.0)
 
 ![Brick Harbor running in the browser](docs/screenshots/desktop.jpg)
+
+![Retro pixel gameplay](docs/screenshots/gameplay.jpg)
 
 ## Play
 
@@ -15,10 +17,10 @@ Clear every brick, catch the ball with the paddle and reach all three shores. Yo
 | Action | Controls |
 | --- | --- |
 | Move | Left/right arrows, A/D, mouse, or drag on the playfield |
-| Launch | Space, Start game / Launch ball, or tap the ready playfield |
+| Launch | Space, PUSH START / SERVE BALL, or tap the ready playfield |
 | Pause / resume | P, Space, or Pause / Resume |
-| New game | New run |
-| Instructions | How to play |
+| New game | RESET GAME |
+| Instructions | CONTROLS |
 
 Switching tabs or leaving the browser window pauses a running game automatically. Sound starts disabled; enable it with the sound button. Scores are earned in play; there is no online leaderboard.
 
@@ -29,8 +31,8 @@ Switching tabs or leaving the browser window pauses a running game automatically
 - Bounded physics substeps, paddle-angle control, life loss and clear pause/restart states.
 - Keyboard, mouse and pointer/touch handlers; a layout that adapts to small screens without stretching the game geometry.
 - Local best score with graceful fallback when browser storage is unavailable.
-- Decorative trails/particles reduced when the OS requests reduced motion.
-- All artwork is drawn with Canvas/CSS/SVG; all sounds use Web Audio oscillators. No downloaded fonts, image packs or audio assets.
+- Decorative particles reduced when the OS requests reduced motion.
+- All artwork is drawn with Canvas/CSS/SVG; all sounds use Web Audio oscillators. The locally bundled Press Start 2P font is SIL OFL 1.1 licensed; no image or audio packs.
 
 ## Run locally
 

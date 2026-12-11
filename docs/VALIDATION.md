@@ -24,3 +24,8 @@ The sandboxed local preview initially timed out; restarting the same loopback-on
 Quoted Brick Harbor game/GitHub searches did not identify a matching software repository in the inspected results; unrelated harbor/game-rule references were present. This is an initial public-name check, not trademark clearance or a claim of exclusive ownership.
 
 The app's MIT license, original visual/audio assets, development-only compiler notices and exact npm lockfile are included. No third-party game assets are distributed.
+
+
+## Retro UI 1.1.0
+
+All 18 tests pass. The engine SHA-256 matches the original v1.0.0 engine. Browser checks: 480x300 pixel canvas at desktop size, locally loaded Arcade font, start and P-pause, 390x844 responsive layout with no horizontal overflow, and no browser console errors. Desktop and mobile screenshots show the real application.
