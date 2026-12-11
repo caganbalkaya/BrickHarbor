@@ -1,0 +1,17 @@
+{
+  "name": "brick-harbor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "An original pocket-sized Breakout arcade game built with TypeScript and Canvas.",
+  "license": "MIT",
+  "author": "Çağan Balkaya",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "dev": "npm run build && node scripts/serve.mjs",
+    "start": "node scripts/serve.mjs"
+  },
+  "engines": { "node": ">=22" },
+  "devDependencies": { "typescript": "7.0.2" }
+}
